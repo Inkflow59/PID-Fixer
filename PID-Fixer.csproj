@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>PID-Fixer</AssemblyName>
+    <RootNamespace>PIDFixer</RootNamespace>
+    <Version>2.0.0</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- PKHeX.Core is already loaded by PKHeX.exe: do not copy it next to the plugin. -->
+    <PackageReference Include="PKHeX.Core" Version="26.10.18" ExcludeAssets="runtime" />
+  </ItemGroup>
+
+</Project>
