@@ -8,12 +8,12 @@
     <LangVersion>latest</LangVersion>
     <AssemblyName>PID-Fixer</AssemblyName>
     <RootNamespace>PIDFixer</RootNamespace>
-    <Version>2.0.0</Version>
+    <Version>2.0.1</Version>
   </PropertyGroup>
 
   <ItemGroup>
     <!-- PKHeX.Core is already loaded by PKHeX.exe: do not copy it next to the plugin. -->
-    <PackageReference Include="PKHeX.Core" Version="26.10.18" ExcludeAssets="runtime" />
+    <PackageReference Include="PKHeX.Core" Version="26.12.2" ExcludeAssets="runtime" />
   </ItemGroup>
 
 </Project>

@@ -15,7 +15,7 @@ Plugin UI languages: **English** and **Français** (Tools → PID Fixer → Opti
 2. Copy it into the `plugins` folder next to `PKHeX.exe`.
 3. Restart PKHeX. The menu is **Tools → PID Fixer**.
 
-The plugin is compiled against PKHeX.Core **26.10.18** (NuGet). Rebuild it after updating PKHeX
+The plugin is compiled against PKHeX.Core **26.12.2** (NuGet). Rebuild it after updating PKHeX
 (change the `PKHeX.Core` version in `PID-Fixer.csproj`).
 
 ## Use
