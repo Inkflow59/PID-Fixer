@@ -8,7 +8,7 @@
     <LangVersion>latest</LangVersion>
     <AssemblyName>PID-Fixer</AssemblyName>
     <RootNamespace>PIDFixer</RootNamespace>
-    <Version>2.0.1</Version>
+    <Version>1.0.1</Version>
   </PropertyGroup>
 
   <ItemGroup>
